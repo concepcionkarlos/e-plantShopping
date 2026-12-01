@@ -217,7 +217,21 @@
     font-weight: 900;
    }
 .continue_shopping_btn{
-  margin-top: -50px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+.total_cart_amount,
+.total_cart_plants,
+.cart-empty,
+.cart-item {
+  color: black;
+}
+.total_cart_plants {
+  font-size: 18px;
+  font-weight: 700;
 }
    @media (max-width: 768px) {
     .cart-container {

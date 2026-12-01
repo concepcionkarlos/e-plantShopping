@@ -43,7 +43,7 @@ body {
 .product-grid {
     display:flex;
     flex-direction: column;
-    width: 100vw;
+    width: 100%;
     align-items: center;
     justify-content: center;
 }
@@ -250,3 +250,46 @@ body {
         text-align: center; /* Align text to the center */
       }
   }
+
+.product-card {
+    color: #333;
+}
+
+.product-description {
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+.plant_heading {
+    color: #333;
+}
+
+.product-button:disabled,
+.product-button:disabled:hover {
+    background-color: grey;
+    cursor: not-allowed;
+}
+
+.cart {
+    position: relative;
+}
+
+.cart_quantity_count {
+    left: 0;
+    margin-left: 0;
+    width: 68px;
+    text-align: center;
+    font-size: 24px;
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        width: 100% !important;
+        justify-content: space-around !important;
+    }
+
+    .tag,
+    .luxury {
+        width: 100%;
+    }
+}
