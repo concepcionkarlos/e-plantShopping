@@ -35,6 +35,10 @@ npm run dev
 npm run deploy
 ```
 
+## Author
+
+**JCConcepcion** (Juan Carlos Concepcion Ametller)
+
 ## License
 
 Apache License 2.0. See [LICENSE](LICENSE).

@@ -121,6 +121,13 @@
   top: 0;
   visibility: visible;
 }
+.content .signature {
+  margin-top: 30px;
+  font-size: 14px;
+  text-align: right;
+  opacity: 0.8;
+}
+
 /* Small screens: stack the welcome text and the company info */
 @media screen and (max-width: 900px) {
   .content {

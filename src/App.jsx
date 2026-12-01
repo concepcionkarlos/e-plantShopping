@@ -32,6 +32,7 @@ function App() {
          </div>
           <div className="aboutus_container">
           <AboutUs/>
+          <p className="signature">© 2026 JCConcepcion</p>
           </div>
           </div>
 

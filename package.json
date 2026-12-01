@@ -2,6 +2,7 @@
   "name": "shoppingcart",
   "private": true,
   "version": "0.0.0",
+  "author": "Juan Carlos Concepcion Ametller (JCConcepcion)",
   "type": "module",
   "scripts": {
     "dev": "vite",
